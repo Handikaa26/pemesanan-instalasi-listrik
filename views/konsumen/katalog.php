@@ -49,8 +49,8 @@ $categories = $db->query("SELECT * FROM kategori")->fetchAll();
 require_once __DIR__ . '/../layouts/header.php';
 ?>
 
-<div class="container py-4">
-    <div class="bg-white p-4 rounded-4 shadow-sm mb-4">
+<div class="container py-3 py-md-4">
+    <div class="bg-white p-3 p-md-4 rounded-4 shadow-sm mb-3 mb-md-4">
         <div class="row align-items-center g-3">
             <div class="col-md-4">
                 <h4 class="fw-bold mb-1">Daftar Paket & Layanan</h4>
