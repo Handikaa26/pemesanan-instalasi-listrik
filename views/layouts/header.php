@@ -143,6 +143,56 @@ $currentUser = get_auth_user();
                 font-size: 0.78rem !important;
                 line-height: 1.25 !important;
             }
+            .product-card-mobile .card-header-mobile {
+                padding: 1.5rem 0.5rem 0.65rem !important;
+            }
+            .product-card-mobile .card-header-mobile .badge {
+                font-size: 0.58rem !important;
+                padding: 0.25em 0.45em !important;
+                margin: 0.35rem !important;
+            }
+            .product-card-mobile .card-header-mobile i.display-4 {
+                font-size: 1.85rem !important;
+                margin-top: 0.4rem !important;
+                margin-bottom: 0.25rem !important;
+            }
+            .product-card-mobile .card-header-mobile .small {
+                font-size: 0.65rem !important;
+            }
+            .product-card-mobile .card-body {
+                padding: 0.7rem !important;
+            }
+            .product-card-mobile h5 {
+                font-size: 0.85rem !important;
+                line-height: 1.25 !important;
+                margin-bottom: 0.35rem !important;
+            }
+            .product-card-mobile .product-desc-mobile {
+                display: none !important;
+            }
+            .product-card-mobile .product-spec-mobile {
+                font-size: 0.64rem !important;
+                padding: 0.35rem 0.45rem !important;
+                margin-bottom: 0.5rem !important;
+                flex-direction: column;
+                gap: 0.15rem;
+            }
+            .product-card-mobile .product-price-mobile {
+                font-size: 0.92rem !important;
+            }
+            .product-card-mobile .product-actions-mobile {
+                flex-direction: column;
+                align-items: stretch !important;
+                gap: 0.4rem !important;
+            }
+            .product-card-mobile .product-btns-mobile {
+                width: 100%;
+                justify-content: space-between;
+            }
+            .product-card-mobile .product-btns-mobile .btn {
+                font-size: 0.72rem !important;
+                padding: 0.28rem 0.55rem !important;
+            }
         }
     </style>
 </head>
