@@ -52,32 +52,32 @@ $categories = $db->query("SELECT * FROM kategori")->fetchAll();
 </div>
 
 <!-- Features / Keunggulan -->
-<div class="container my-5">
-    <div class="row g-4 text-center">
-        <div class="col-md-3">
-            <div class="card card-custom p-4 h-100">
-                <div class="text-primary mb-3"><i class="bi bi-tools fs-1"></i></div>
+<div class="container my-4 my-md-5">
+    <div class="row g-2 g-md-4 text-center">
+        <div class="col-6 col-md-3">
+            <div class="card card-custom feature-card-mobile p-4 h-100">
+                <div class="text-primary mb-2 mb-md-3"><i class="bi bi-tools fs-2 fs-md-1"></i></div>
                 <h6 class="fw-bold">Teknisi Berpengalaman</h6>
                 <p class="text-muted small mb-0">Dikerjakan langsung oleh teknisi berkeahlian dan bersertifikasi kelistrikan.</p>
             </div>
         </div>
-        <div class="col-md-3">
-            <div class="card card-custom p-4 h-100">
-                <div class="text-warning mb-3"><i class="bi bi-patch-check fs-1"></i></div>
+        <div class="col-6 col-md-3">
+            <div class="card card-custom feature-card-mobile p-4 h-100">
+                <div class="text-warning mb-2 mb-md-3"><i class="bi bi-patch-check fs-2 fs-md-1"></i></div>
                 <h6 class="fw-bold">Material Berstandar SNI</h6>
                 <p class="text-muted small mb-0">Kabel dan komponen MCB kualitas teruji standar PUIL menjamin keamanan keluarga.</p>
             </div>
         </div>
-        <div class="col-md-3">
-            <div class="card card-custom p-4 h-100">
-                <div class="text-success mb-3"><i class="bi bi-calendar2-check fs-1"></i></div>
+        <div class="col-6 col-md-3">
+            <div class="card card-custom feature-card-mobile p-4 h-100">
+                <div class="text-success mb-2 mb-md-3"><i class="bi bi-calendar2-check fs-2 fs-md-1"></i></div>
                 <h6 class="fw-bold">Jadwal Tepat Waktu</h6>
                 <p class="text-muted small mb-0">Konfirmasi pemesanan cepat dan penjadwalan kunjungan fleksibel sesuai waktu Anda.</p>
             </div>
         </div>
-        <div class="col-md-3">
-            <div class="card card-custom p-4 h-100">
-                <div class="text-info mb-3"><i class="bi bi-file-earmark-text fs-1"></i></div>
+        <div class="col-6 col-md-3">
+            <div class="card card-custom feature-card-mobile p-4 h-100">
+                <div class="text-info mb-2 mb-md-3"><i class="bi bi-file-earmark-text fs-2 fs-md-1"></i></div>
                 <h6 class="fw-bold">Kuitansi & Invoice Resmi</h6>
                 <p class="text-muted small mb-0">Sistem terintegrasi dengan bukti pembayaran dan pencetakan kuitansi resmi.</p>
             </div>
@@ -86,20 +86,20 @@ $categories = $db->query("SELECT * FROM kategori")->fetchAll();
 </div>
 
 <!-- Kategori Layanan -->
-<div class="container my-5">
-    <div class="d-flex justify-content-between align-items-end mb-4">
+<div class="container my-4 my-md-5">
+    <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3 mb-md-4">
         <div>
             <h4 class="fw-bold mb-1">Kategori Layanan</h4>
             <p class="text-muted small mb-0">Pilih kategori instalasi sesuai kebutuhan properti Anda</p>
         </div>
-        <a href="index.php?page=katalog" class="text-primary fw-semibold text-decoration-none small">Lihat Semua <i class="bi bi-arrow-right"></i></a>
+        <a href="index.php?page=katalog" class="text-primary fw-semibold text-decoration-none small text-nowrap">Lihat Semua <i class="bi bi-arrow-right"></i></a>
     </div>
 
-    <div class="row g-3">
+    <div class="row g-2 g-md-3">
         <?php foreach ($categories as $cat): ?>
         <div class="col-6 col-md-4 col-lg-2">
             <a href="index.php?page=katalog&kategori=<?= $cat['id_kategori'] ?>" class="text-decoration-none text-dark">
-                <div class="card card-custom text-center p-3 h-100 border hover-border-primary">
+                <div class="card card-custom kategori-card-mobile text-center p-3 h-100 border hover-border-primary">
                     <div class="bg-light p-3 rounded-circle d-inline-block mx-auto mb-2 text-primary">
                         <i class="bi bi-lightning-charge fs-4"></i>
                     </div>

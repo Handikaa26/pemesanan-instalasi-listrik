@@ -89,6 +89,61 @@ $currentUser = get_auth_user();
             background: #0f172a;
             color: #94a3b8;
         }
+        /* Responsif Khusus Tampilan HP */
+        @media (max-width: 767.98px) {
+            .navbar-custom {
+                padding-top: 0.65rem !important;
+                padding-bottom: 0.65rem !important;
+            }
+            .navbar-brand {
+                font-size: 0.98rem !important;
+                gap: 0.45rem !important;
+            }
+            .navbar-brand .bg-warning {
+                padding: 0.35rem 0.45rem !important;
+                font-size: 0.9rem;
+            }
+            .navbar-toggler {
+                padding: 0.3rem 0.55rem;
+                font-size: 0.95rem;
+            }
+            .hero-banner {
+                border-radius: 1rem !important;
+                padding: 1.35rem 1.15rem !important;
+            }
+            .hero-banner h1, .hero-banner .display-5 {
+                font-size: 1.45rem !important;
+                line-height: 1.25 !important;
+            }
+            .hero-banner p.lead {
+                font-size: 0.85rem !important;
+                line-height: 1.45 !important;
+            }
+            .hero-banner .btn-lg {
+                font-size: 0.9rem !important;
+                padding: 0.6rem 1.2rem !important;
+                width: 100%;
+                white-space: nowrap;
+            }
+            .feature-card-mobile {
+                padding: 0.9rem 0.65rem !important;
+            }
+            .feature-card-mobile h6 {
+                font-size: 0.82rem !important;
+                margin-bottom: 0.25rem !important;
+            }
+            .feature-card-mobile p {
+                font-size: 0.72rem !important;
+                line-height: 1.35 !important;
+            }
+            .kategori-card-mobile {
+                padding: 0.85rem 0.5rem !important;
+            }
+            .kategori-card-mobile h6 {
+                font-size: 0.78rem !important;
+                line-height: 1.25 !important;
+            }
+        }
     </style>
 </head>
 <body>
